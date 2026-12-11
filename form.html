@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма для пропозиції міста до наступного рейтингу блогу.">
+  <title>Запропонувати місто — Мої 3 найкращі міста світу</title>
+</head>
+<body>
+  <header>
+    <p><a href="index.html">Мої 3 найкращі міста світу</a></p>
+    <nav aria-label="Основна навігація">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="city-kyiv.html">Київ</a></li>
+        <li><a href="city-barcelona.html">Барселона</a></li>
+        <li><a href="city-tokyo.html">Токіо</a></li>
+        <li><a href="form.html" aria-current="page">Запропонувати місто</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Запропонувати місто для наступного рейтингу</h1>
+    <p>Поля, позначені зірочкою (*), є обов'язковими.</p>
+
+    <form action="#" method="get">
+      <fieldset>
+        <legend>Про вас</legend>
+        <p>
+          <label for="name">Ваше ім'я *</label><br>
+          <input type="text" id="name" name="name" autocomplete="name" minlength="2" maxlength="50" required>
+        </p>
+        <p>
+          <label for="email">Email *</label><br>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+        </p>
+        <p>
+          <label for="age">Вік</label><br>
+          <input type="number" id="age" name="age" min="10" max="120">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Місто</legend>
+        <p>
+          <label for="city">Назва міста *</label><br>
+          <input type="text" id="city" name="city" required>
+        </p>
+        <p>
+          <label for="country">Країна *</label><br>
+          <input type="text" id="country" name="country" list="countries" required>
+          <datalist id="countries">
+            <option value="Україна"></option>
+            <option value="Італія"></option>
+            <option value="Франція"></option>
+            <option value="Японія"></option>
+            <option value="США"></option>
+          </datalist>
+        </p>
+        <p>
+          <label for="continent">Частина світу *</label><br>
+          <select id="continent" name="continent" required>
+            <option value="">— оберіть —</option>
+            <option value="europe">Європа</option>
+            <option value="asia">Азія</option>
+            <option value="africa">Африка</option>
+            <option value="north-america">Північна Америка</option>
+            <option value="south-america">Південна Америка</option>
+            <option value="oceania">Океанія</option>
+          </select>
+        </p>
+        <p>
+          <label for="visit-date">Коли ви там були</label><br>
+          <input type="month" id="visit-date" name="visit_date">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Тип пропозиції *</legend>
+        <p>
+          <input type="radio" id="type-new" name="suggestion_type" value="new" required checked>
+          <label for="type-new">Нове місто до рейтингу</label><br>
+          <input type="radio" id="type-replace" name="suggestion_type" value="replace">
+          <label for="type-replace">Замінити одне з міст рейтингу</label><br>
+          <input type="radio" id="type-idea" name="suggestion_type" value="idea">
+          <label for="type-idea">Ідея для окремого допису</label>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Чим цікаве місто</legend>
+        <p>
+          <input type="checkbox" id="int-history" name="interests" value="history">
+          <label for="int-history">Історія</label><br>
+          <input type="checkbox" id="int-architecture" name="interests" value="architecture">
+          <label for="int-architecture">Архітектура</label><br>
+          <input type="checkbox" id="int-food" name="interests" value="food">
+          <label for="int-food">Гастрономія</label><br>
+          <input type="checkbox" id="int-nature" name="interests" value="nature">
+          <label for="int-nature">Природа</label>
+        </p>
+        <p>
+          <label for="rating">Ваша оцінка міста (1–10) *</label><br>
+          <input type="number" id="rating" name="rating" min="1" max="10" step="0.5" required>
+        </p>
+        <p>
+          <label for="reason">Чому варто відвідати це місто? *</label><br>
+          <textarea id="reason" name="reason" rows="6" cols="60" minlength="20" required></textarea>
+        </p>
+        <p>
+          <label for="link">Посилання на додаткову інформацію</label><br>
+          <input type="url" id="link" name="link" placeholder="https://">
+        </p>
+      </fieldset>
+
+      <p>
+        <input type="checkbox" id="consent" name="consent" value="yes" required>
+        <label for="consent">Я погоджуюся, що мою пропозицію може бути опубліковано в блозі *</label>
+      </p>
+
+      <p>
+        <button type="submit">Надіслати пропозицію</button>
+        <button type="reset">Очистити форму</button>
+      </p>
+    </form>
+    <p><small>Примітка: сайт статичний, тому дані форми нікуди не надсилаються — форма демонструє HTML-розмітку та вбудовану перевірку полів.</small></p>
+  </main>
+
+  <footer>
+    <p>Автор: <strong>Ім'я Прізвище</strong>, група ______</p>
+    <p>Лабораторна робота 1 з дисципліни «WEB-програмування», 2026 р.</p>
+    <p><a href="index.html">↑ На головну</a></p>
+  </footer>
+</body>
+</html>
